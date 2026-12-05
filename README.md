@@ -11,7 +11,7 @@ Silakan lengkapi formulir di bawah ini dengan cermat agar tim instruktur & revie
 - **NIM**: 230211206 
 - **Username GitHub**: @myudhaprata2025-afk 
 - **URL Repositori Submission Pribadi**: https://github.com//GDGoC-n8n-StudyJam
-- **Path Berkas Submission**: `submissions/https://github.com/myudhaprata2025-afk/GDGoC-n8n-StudyJam 
+- **Path Berkas Submission**: https://github.com/myudhaprata2025-afk/GDGoC-n8n-StudyJam 
 
 ---
 
