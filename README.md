@@ -7,11 +7,11 @@ Silakan lengkapi formulir di bawah ini dengan cermat agar tim instruktur & revie
 ---
 
 ### 👤 Data Diri & Repositori Peserta
-- **Nama Lengkap**: <!-- Isi sesuai nama lengkap untuk e-sertifikat -->
-- **NIM**: <!-- Isi Nomor Induk Mahasiswa aktif kamu -->
-- **Username GitHub**: @<!-- username_kamu -->
-- **URL Repositori Submission Pribadi**: https://github.com/<!-- USERNAME -->/GDGoC-n8n-StudyJam
-- **Path Berkas Submission**: `submissions/<!-- NIM_NamaLengkap.md -->`
+- **Nama Lengkap**: Muhammad Yudha Pratama 
+- **NIM**: 230211206 
+- **Username GitHub**: @myudhaprata2025-afk 
+- **URL Repositori Submission Pribadi**: https://github.com//GDGoC-n8n-StudyJam
+- **Path Berkas Submission**: `submissions/https://github.com/myudhaprata2025-afk/GDGoC-n8n-StudyJam 
 
 ---
 
